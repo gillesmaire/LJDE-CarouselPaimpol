@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instant>
+  <LocationUI clock-mode="MinSec"/>
+  <Main x="0" y="0" w="3840" h="2070" current-tab="editor"/>
+  <Mixer mixer-rhs-pane1-pos="0.60000002384185791" mixer-rhs_pane2-pos="0.69999998807907104" mixer-list-hpane-pos="0.13975155353546143" mixer-inner-pane-pos="0.47663551568984985" narrow-strips="0" show-mixer="0" maximised="0" show-mixer-list="1" monitor-section-visible="0" foldback-strip-visible="1" show-vca-pane="1">
+    <Window name="Console de mixage" visible="0" x-off="0" y-off="0" x-size="3840" y-size="2070" tabbed="0"/>
+  </Mixer>
+  <Preferences>
+    <Window name="Préférences" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" tabbed="1"/>
+  </Preferences>
+  <Meterbridge show-meterbridge="0">
+    <geometry x-size="600" y-size="400" x-pos="1" y-pos="1"/>
+  </Meterbridge>
+  <Recorder recorder-vpane-pos="0.5547945499420166">
+    <Window name="Enregistreur" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" tabbed="1"/>
+  </Recorder>
+  <TriggerPage triggerpage-hpane-pos="0.75" triggerpage-sidebar-page="0">
+    <Window name="Cues" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" tabbed="1"/>
+  </TriggerPage>
+  <ClockModes>
+    <Clock name="primary" mode="MinSec" on="1"/>
+    <Clock name="secondary" mode="Timecode" on="1"/>
+    <Clock name="bigclock" mode="Timecode" on="1"/>
+    <Clock name="nudge" mode="Timecode" on="1"/>
+    <Clock name="EditorTimeInfo-selection-start" mode="Timecode" on="0"/>
+    <Clock name="EditorTimeInfo-selection-end" mode="Timecode" on="0"/>
+    <Clock name="EditorTimeInfo-selection-length" mode="Timecode" on="0"/>
+    <Clock name="EditorTimeInfo-punch-start" mode="Timecode" on="1"/>
+    <Clock name="EditorTimeInfo-punch-end" mode="Timecode" on="1"/>
+    <Clock name="ToolbarTimeInfo-selection-start" mode="Timecode" on="0"/>
+    <Clock name="ToolbarTimeInfo-selection-end" mode="Timecode" on="0"/>
+    <Clock name="ToolbarTimeInfo-selection-length" mode="Timecode" on="0"/>
+  </ClockModes>
+  <LastUsedSnapshot name="CarrouselPaimpol"/>
+  <Editor id="41" edit-horizontal-pane-pos="0.83723956346511841" notebook-shrunk="0" edit-vertical-pane-pos="0.97376704216003418" mixer-width="Wide" zoom-focus="ZoomFocusPlayhead" zoom="5939" grid-type="GridTypeBeatDiv2" snap-mode="SnapOff" internal-grid-type="GridTypeBeat" internal-snap-mode="SnapOff" pre-internal-grid-type="GridTypeBeatDiv2" pre-internal-snap-mode="SnapOff" edit-point="EditAtMouse" visible-track-count="-1" marker-click-behavior="MarkerClickSelectOnly" draw-length="GridTypeNone" draw-velocity="-1" draw-channel="-1" playhead="12921341" left-frame="0" y-origin="0" maximised="0" follow-playhead="0" stationary-playhead="0" mouse-mode="MouseObject" join-object-range="0" show-editor-mixer="1" show-editor-list="1" editor-list-page="0" show-marker-lines="1" show-touched-automation="0" nudge-clock-value="a1223040000@a0">
+    <Window name="Éditeur" visible="0" x-off="-1" y-off="-1" x-size="-1" y-size="-1" tabbed="1"/>
+    <Buttons>
+      <Press/>
+      <Release/>
+    </Buttons>
+    <Selection>
+      <Marker id="141805" start="1"/>
+    </Selection>
+    <EditorLocations clock-mode="BBT"/>
+  </Editor>
+</instant>

@@ -1,0 +1,64 @@
+@prefix atom: <http://lv2plug.in/ns/ext/atom#> .
+@prefix lv2: <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix state: <http://lv2plug.in/ns/ext/state#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+	a pset:Preset ;
+	lv2:appliesTo <https://github.com/brummer10/Fluida.lv2> ;
+	state:state [
+		atom:Path "/home/gilles/MIDI/Jazz Kit.sf2" ;
+		<https://github.com/brummer10/Fluida.lv2#instrument> "16"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_level> "0.81"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_width> "34.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_damp> "0.38999999"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_size> "0.65999997"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#reverb_on> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_type> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_depth> "7.5999999"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_speed> "2.54999995"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_lev> "2.60000014"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_voices> "60"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#chorus_on> "0"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel_pressure> "68"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel> "9"^^xsd:int ;
+		<https://github.com/brummer10/Fluida.lv2#channel_list> [
+			a atom:Vector ;
+			atom:childType atom:Int ;
+			rdf:value (
+				"16"^^xsd:int
+				"1"^^xsd:int
+				"2"^^xsd:int
+				"3"^^xsd:int
+				"4"^^xsd:int
+				"5"^^xsd:int
+				"6"^^xsd:int
+				"7"^^xsd:int
+				"8"^^xsd:int
+				"0"^^xsd:int
+				"10"^^xsd:int
+				"11"^^xsd:int
+				"12"^^xsd:int
+				"13"^^xsd:int
+				"14"^^xsd:int
+				"15"^^xsd:int
+			)
+		] ;
+		<https://github.com/brummer10/Fluida.lv2#gain> "0.81"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#tuning> "0.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#finetuning> "440.0"^^xsd:float ;
+		<https://github.com/brummer10/Fluida.lv2#midicc> [
+			a atom:Vector ;
+			atom:childType atom:Int ;
+			rdf:value (
+				"57"^^xsd:int
+				"39"^^xsd:int
+				"34"^^xsd:int
+				"6"^^xsd:int
+			)
+		] ;
+		<https://github.com/brummer10/Fluida.lv2#velocity> "105"^^xsd:int
+	] .
